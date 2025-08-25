@@ -1,0 +1,7 @@
+#fw-slider-fields .fw-slide-block{background:#fff;border:1px solid #e2e8f0;padding:16px;border-radius:8px;margin:12px 0}
+#fw-slider-fields .fw-grid label{display:block;margin-bottom:12px}
+#fw-slider-fields .fw-two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+#fw-slider-fields .fw-three{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px}
+#fw-slider-fields .fw-image-row{margin:12px 0}
+#fw-slider-fields input[type="text"], #fw-slider-fields input[type="url"], #fw-slider-fields textarea{width:100%}
+#fw-slider-fields .link-delete{color:#b91c1c}
